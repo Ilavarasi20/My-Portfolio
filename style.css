@@ -1556,3 +1556,24 @@ body.modal-open {
         right: 12px;
     }
 }
+/* Certificate images - always visible */
+
+.achievement-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #fff;
+    padding: 8px;
+    border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+    .achievement-container {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-card img {
+        height: 210px;
+    }
+}
