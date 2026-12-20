@@ -1577,3 +1577,154 @@ body.modal-open {
         height: 210px;
     }
 }
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* Resume download button */
+
+.resume-btn {
+    display: inline-block;
+    background: #8055b5;
+    color: #ffffff;
+    border: 2px solid #8055b5;
+    padding: 12px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.resume-btn:hover {
+    background: #68469a;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   CERTIFICATES - ALWAYS VISIBLE
+   No clicking or popup required
+========================================= */
+
+#certifications {
+    width: 100%;
+    overflow: visible;
+}
+
+.achievement-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.achievement-card {
+    width: 100%;
+    min-width: 0;
+    cursor: default;
+
+    /* Prevent scroll-reveal from hiding certificates */
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+}
+
+.achievement-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    background: #faf8ff;
+    border: 1px solid #eee5fa;
+    border-radius: 12px;
+    padding: 8px;
+
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Remove image zoom on hover */
+
+.achievement-card:hover img {
+    transform: none;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 900px) {
+
+    .achievement-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+
+    #certifications {
+        padding: 50px 5%;
+    }
+
+    .achievement-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .achievement-card {
+        padding: 15px;
+    }
+
+    .achievement-card img {
+        width: 100%;
+        height: 230px;
+        object-fit: contain;
+    }
+
+    .achievement-card h3 {
+        font-size: 17px;
+    }
+
+    .achievement-card p {
+        font-size: 14px;
+    }
+
+    .home-buttons {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .resume-btn {
+        text-align: center;
+    }
+
+    .portfolio-decor {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
+
+/* Extra small mobile screens */
+
+@media screen and (max-width: 380px) {
+
+    .home h1 {
+        font-size: 29px;
+    }
+
+    .achievement-card img {
+        height: 200px;
+    }
+
+    .resume-btn {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+
+}
