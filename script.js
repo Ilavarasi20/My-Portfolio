@@ -125,10 +125,10 @@ document.addEventListener("DOMContentLoaded", () => {
     // ==================================
 
     const revealElements = document.querySelectorAll(
-        ".about-text, .detail-card, .skill-card, " +
-        ".project-card, .achievement-card, " +
-        ".achievement-box, .experience-card, .contact-card"
-    );
+  ".about-text, .detail-card, .skill-card, " +
+  ".project-card, .achievement-box, " +
+  ".experience-card, .contact-card"
+);
 
     const reduceMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)"
